@@ -1,0 +1,8 @@
+global:
+  scrape_interval: 5s # Scrapes your Flask /metrics endpoint every 5 seconds
+
+scrape_configs:
+  - job_name: "flask-demoapp"
+    metrics_path: "/metrics"
+    static_configs:
+      - targets: ["host.docker.internal:5001"]
