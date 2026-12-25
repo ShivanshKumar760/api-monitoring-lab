@@ -10,4 +10,4 @@ RUN useradd -m -u 10001 appuser
 USER 10001
 
 EXPOSE 5000
-CMD [ "gunicorn","--biind","0.0.0.0:5000","--workers","1","--threads","4","app:app" ]
+CMD [ "gunicorn","--bind","0.0.0.0:5000","--workers","1","--threads","4","app:app" ]
