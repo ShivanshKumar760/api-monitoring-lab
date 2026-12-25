@@ -43,7 +43,7 @@ A lightweight Python Flask REST API instrumented with `prometheus_client` to exp
 
 ## Grafana Dashboard Preview
 
-![Grafana Dashboard Preview](./assets/grafana-dashboard.png)
+![Grafana Dashboard Preview](./assets/grafana-dashboard.jpg)
 
 ---
 
